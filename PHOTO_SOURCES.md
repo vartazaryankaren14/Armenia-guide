@@ -104,9 +104,6 @@
 - **Спитакавор**, [ag_103_3.webp](https://commons.wikimedia.org/wiki/File:Spitakavor,_Vayots_Dzor.jpg): Anahit Makarian, CC BY-SA 4.0
 - **Канатная дорога «Крылья Татева»**, [ag_087_1.webp](https://commons.wikimedia.org/wiki/File:Wings_of_Tatev_Cable_Car_(37202335960).jpg): David Stanley from Nanaimo, Canada, CC BY 2.0
 - **Караундж (Зорац Карер)**, [ag_092_3.webp](https://commons.wikimedia.org/wiki/File:Karahunj_or_Zorats_Karer,_Syunik,_Armenia_-_panoramio_(2).jpg): Armen Manukov, CC BY 3.0
-- **Мегри**, [ag_093_1.webp](https://commons.wikimedia.org/wiki/File:Meghri.jpg): unbdaveable, CC BY 2.0
-- **Мегри**, [ag_093_2.webp](https://commons.wikimedia.org/wiki/File:Meghri_church.JPG): Zorik Galstyan, CC BY-SA 3.0
-- **Мегри**, [ag_093_3.webp](https://commons.wikimedia.org/wiki/File:Sights_of_Meghri_(6).jpg): Soghomon Matevosyan, CC BY-SA 4.0
 - **Татевский монастырь**, [ag_086_1.webp](https://commons.wikimedia.org/wiki/File:Monasterio_de_Tatev,_Armenia,_2016-10-01,_DD_70.jpg): Diego Delso, CC BY-SA 4.0
 - **Татевский монастырь**, [ag_086_2.webp](https://commons.wikimedia.org/wiki/File:Monasterio_de_Tatev,_Armenia,_2016-10-01,_DD_71-73_HDR.jpg): Diego Delso, CC BY-SA 4.0
 - **Хндзореск и подвесной мост**, [ag_089_1.webp](https://commons.wikimedia.org/wiki/File:Khndzoresk_(35252734534).jpg): Arian Zwegers from Brussels, Belgium, CC BY 2.0
