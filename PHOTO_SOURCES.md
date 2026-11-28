@@ -165,6 +165,7 @@
 - **Озеро Цовер**, [ag_095_3.webp](https://commons.wikimedia.org/wiki/File:%D4%B4%D5%BD%D5%A5%D5%B2%D5%AB_%D4%BE%D5%B8%D5%BE%D5%A5%D6%80_%D5%AC%D5%AB%D5%B3_D5.jpg): Dav Sargsyan, CC0
 - **Храм Звартноц**, [ag_045_1.webp](https://commons.wikimedia.org/wiki/File:Ruins_of_Zvartnots_Cathedral_with_Mount_Ararat_Backdrop_-_Near_Yerevan_-_Armenia_(18805091799).jpg): Adam Jones, CC BY-SA 2.0; преобразовано в WebP для Armenia Guide
 - **Храм Звартноц**, [ag_045_2.webp](https://commons.wikimedia.org/wiki/File:Zvartnots-Columns.jpg): Steven C. Price, CC BY-SA 4.0; преобразовано в WebP для Armenia Guide
+- **Храм Звартноц**, [ag_045_3.webp](images/places/ag_045_3.webp): фотография, предоставленная пользователем 28.11.2026; автор и лицензия отдельно не указаны; преобразована в WebP для Armenia Guide
 - **Сагмосаванк**, [ag_050_1.webp](https://commons.wikimedia.org/wiki/File:Saghmosavank_Monastery_Complex_01.jpg): Մարի Ավետիսյան, CC BY-SA 4.0. Исходное изображение уменьшено и перекодировано в WebP.
 - **Сагмосаванк**, [ag_050_2.webp](https://commons.wikimedia.org/wiki/File:Interior_of_Saghmosavank_Monastery_-_Kasagh_Gorge_-_Near_Yerevan_-_Armenia_%2818991423935%29.jpg): Adam Jones from Kelowna, BC, Canada, CC BY-SA 2.0. Исходное изображение уменьшено и перекодировано в WebP.
 - **Ангельский каньон**, [ag_043_1.webp](https://commons.wikimedia.org/wiki/File:Angels%27_canyon%2C_Dashtakhar.jpg): Գարվիք, CC BY-SA 4.0. Исходное изображение уменьшено и перекодировано в WebP.
