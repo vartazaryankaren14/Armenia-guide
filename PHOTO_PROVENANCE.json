@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-24",
+  "updated_at": "2026-11-28",
   "label": "ИИ-визуализация — не документальное фото",
-  "notice": "Изображения, созданные ИИ, не являются документальными фотографиями. В карточке Звартноца третий кадр — художественная закатная иллюстрация, два первых — настоящие фотографии.",
+  "notice": "Изображения, созданные ИИ, не являются документальными фотографиями. В карточке Звартноца третий кадр — художественная закатная иллюстрация, два первых — настоящие фотографии. Все три изображения церкви Святой Рипсиме (ag_046) — сгенерированные ИИ-иллюстрации.",
   "generated_images": [
     {
       "place": "Каскад",
@@ -176,6 +176,30 @@
       "id": "ag_045",
       "slot": 3,
       "path": "images/places/ag_045_3.webp",
+      "kind": "AI-generated",
+      "verified_as_actual_photo": false
+    },
+    {
+      "place": "Церковь Святой Рипсиме",
+      "id": "ag_046",
+      "slot": 1,
+      "path": "images/places/ag_046_1.webp",
+      "kind": "AI-generated",
+      "verified_as_actual_photo": false
+    },
+    {
+      "place": "Церковь Святой Рипсиме",
+      "id": "ag_046",
+      "slot": 2,
+      "path": "images/places/ag_046_2.webp",
+      "kind": "AI-generated",
+      "verified_as_actual_photo": false
+    },
+    {
+      "place": "Церковь Святой Рипсиме",
+      "id": "ag_046",
+      "slot": 3,
+      "path": "images/places/ag_046_3.webp",
       "kind": "AI-generated",
       "verified_as_actual_photo": false
     }
