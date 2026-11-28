@@ -1,0 +1,29 @@
+name: Export Armenia Guide photo review folders
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/export-guide-photos.yml'
+      - 'scripts/export_guide_photos.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout guide snapshot
+        uses: actions/checkout@v4
+      - name: Build organized review ZIP
+        run: python scripts/export_guide_photos.py
+      - name: Upload archive for editing
+        uses: actions/upload-artifact@v4
+        with:
+          name: Armenia_Guide_Photos_for_review
+          path: Armenia_Guide_Photos_for_review.zip
+          retention-days: 30
+          if-no-files-found: error
