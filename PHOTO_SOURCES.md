@@ -14,9 +14,9 @@
 - **Гора Арагац**, [ag_049_1.webp](https://commons.wikimedia.org/wiki/File:View_from_Lake_Kari_to_Mount_Aragats.jpg): Wowan1978, CC BY-SA 4.0; снимок преобразован в WebP для Armenia Guide
 - **Гора Арагац**, [ag_049_2.webp](https://commons.wikimedia.org/wiki/File:Aragats_crater_05.jpg): Albero, CC BY-SA 4.0; снимок преобразован в WebP для Armenia Guide
 - **Гора Арагац**, [ag_049_3.webp](https://commons.wikimedia.org/wiki/File:Mount_Aragats_2020-05-11.jpg): Armenak Margarian, CC BY-SA 4.0; снимок преобразован в WebP для Armenia Guide
-- **Крепость Амберд**, [ag_047_1.webp](https://commons.wikimedia.org/wiki/File:Amberd_fortress,_Armenia.jpg): Vitbaisa, CC BY-SA 4.0
-- **Крепость Амберд**, [ag_047_2.webp](https://commons.wikimedia.org/wiki/File:Amberd_fortress_and_Church_St._Astvatsatsin.jpg): Vladimir Pankratov, CC BY-SA 2.0; уменьшено и преобразовано в WebP для Armenia Guide
-- **Крепость Амберд**, [ag_047_3.webp](https://commons.wikimedia.org/wiki/File:View_of_Amberd_fortress,_Armenia.jpg): TigranG8403, CC BY-SA 4.0; уменьшено и преобразовано в WebP для Armenia Guide
+- **Крепость Амберд и церковь Ваграмашен**, [ag_047_1.webp](https://commons.wikimedia.org/wiki/File:Amberd_fortress,_Armenia.jpg): Vitbaisa, CC BY-SA 4.0
+- **Крепость Амберд и церковь Ваграмашен**, [ag_047_2.webp](https://commons.wikimedia.org/wiki/File:Amberd_fortress_and_Church_St._Astvatsatsin.jpg): Vladimir Pankratov, CC BY-SA 2.0; уменьшено и преобразовано в WebP для Armenia Guide
+- **Крепость Амберд и церковь Ваграмашен**, [ag_047_3.webp](https://commons.wikimedia.org/wiki/File:View_of_Amberd_fortress,_Armenia.jpg): TigranG8403, CC BY-SA 4.0; уменьшено и преобразовано в WebP для Armenia Guide
 - **Крепость Даштадем**, [ag_053_1.webp](https://commons.wikimedia.org/wiki/File:Dashtadem_Fortress_in_the_Aragatsotn_Province_of_Armenia_02.jpg): Beko, CC BY-SA 4.0
 - **Крепость Даштадем**, [ag_053_2.webp](https://commons.wikimedia.org/wiki/File:Dashtadem_Fortress_in_the_Aragatsotn_Province_of_Armenia_04.jpg): Beko, CC BY-SA 4.0
 - **Крепость Даштадем**, [ag_053_3.webp](https://commons.wikimedia.org/wiki/File:Dashtadem_Fortress_in_the_Aragatsotn_Province_of_Armenia_07.jpg): Beko, CC BY-SA 4.0
@@ -29,7 +29,7 @@
 - **Озеро Кари**, [ag_048_1.webp](https://commons.wikimedia.org/wiki/File:Lake_Kari,_Armenia_12%E2%80%A408%E2%80%A42018_(2).jpg): Beko, CC BY-SA 4.0
 - **Озеро Кари**, [ag_048_2.webp](https://commons.wikimedia.org/wiki/File:Lake_Kari,_Armenia_12%E2%80%A408%E2%80%A42018_(6).jpg): Beko, CC BY-SA 4.0
 - **Озеро Кари**, [ag_048_3.webp](https://commons.wikimedia.org/wiki/File:Lake_Kari,_Armenia_12%E2%80%A408%E2%80%A42018_(8).jpg): Beko, CC BY-SA 4.0
-- **Сагмосаванк**, [ag_050_3.webp](https://commons.wikimedia.org/wiki/File:Saghmosavank_028.jpg): Soghomon Matevosyan, CC BY-SA 4.0
+- **Монастырь Сагмосаванк и ущелье Касах**, [ag_050_3.webp](https://commons.wikimedia.org/wiki/File:Saghmosavank_028.jpg): Soghomon Matevosyan, CC BY-SA 4.0
 - **Ангельский каньон**, [ag_043_2.webp](https://commons.wikimedia.org/wiki/File:Angels%27_canyon,_Armenia_01.jpg): Ավետիսյան91, CC BY-SA 4.0
 - **Двин**, [ag_042_1.webp](https://commons.wikimedia.org/wiki/File:The_ruins_of_Ancient_Dvin_03.jpg): Vardouhie Ghazarian, CC BY-SA 4.0
 - **Хор Вирап**, [ag_041_1.webp](https://commons.wikimedia.org/wiki/File:Khor_Virap_Monastery_and_Mount_Ararat,_Armenia.jpg): Andrew Behesnilian (MrAndrew47), CC BY-SA 3.0
@@ -139,9 +139,9 @@
 - **Цицернакаберд**, `ag_039_1.webp`: сгенерированная ИИ-визуализация для Armenia Guide; не документальная фотография и может отличаться от реального объекта.
 - **Цицернакаберд**, `ag_039_2.webp`: сгенерированная ИИ-визуализация для Armenia Guide; не документальная фотография и может отличаться от реального объекта.
 - **Цицернакаберд**, `ag_039_3.webp`: сгенерированная ИИ-визуализация для Armenia Guide; не документальная фотография и может отличаться от реального объекта.
-- **Ущелье Касах**, [ag_097_1.webp](https://commons.wikimedia.org/wiki/File:Kasagh_Gorge_from_Saghmosavan.jpg): FingerWiki, CC BY-SA 4.0
-- **Ущелье Касах**, [ag_097_2.webp](https://commons.wikimedia.org/wiki/File:Kasakh_gorge_near_Sagmosavank_monastery.jpg): Vladimir Pankratov, CC BY-SA 4.0
-- **Ущелье Касах**, [ag_097_3.webp](https://commons.wikimedia.org/wiki/File:View_of_the_Kasakh_Gorge.jpg): Wowan1978, CC BY-SA 4.0
+- **Монастырь Сагмосаванк и ущелье Касах (панорамы ущелья)**, [ag_097_1.webp](https://commons.wikimedia.org/wiki/File:Kasagh_Gorge_from_Saghmosavan.jpg): FingerWiki, CC BY-SA 4.0
+- **Монастырь Сагмосаванк и ущелье Касах (панорамы ущелья)**, [ag_097_2.webp](https://commons.wikimedia.org/wiki/File:Kasakh_gorge_near_Sagmosavank_monastery.jpg): Vladimir Pankratov, CC BY-SA 4.0
+- **Монастырь Сагмосаванк и ущелье Касах (панорамы ущелья)**, [ag_097_3.webp](https://commons.wikimedia.org/wiki/File:View_of_the_Kasakh_Gorge.jpg): Wowan1978, CC BY-SA 4.0
 - **Монастырь Макараванк**, [ag_101_1.webp](https://commons.wikimedia.org/wiki/File:Makaravank_monastery.jpg): Vahe Pirumian, CC BY-SA 4.0
 - **Монастырь Макараванк**, [ag_101_2.webp](https://commons.wikimedia.org/wiki/File:Makaravank_Monastery,_Armenia.jpg): Serouj, CC BY-SA 3.0
 - **Монастырь Макараванк**, [ag_101_3.webp](https://commons.wikimedia.org/wiki/File:Makaravank_monastery,_Armenia.jpg): Anahit Makarian, CC BY-SA 4.0
@@ -166,8 +166,8 @@
 - **Храм Звартноц**, [ag_045_1.webp](https://commons.wikimedia.org/wiki/File:Ruins_of_Zvartnots_Cathedral_with_Mount_Ararat_Backdrop_-_Near_Yerevan_-_Armenia_(18805091799).jpg): Adam Jones, CC BY-SA 2.0; преобразовано в WebP для Armenia Guide
 - **Храм Звартноц**, [ag_045_2.webp](https://commons.wikimedia.org/wiki/File:Zvartnots-Columns.jpg): Steven C. Price, CC BY-SA 4.0; преобразовано в WebP для Armenia Guide
 - **Храм Звартноц**, [ag_045_3.webp](images/places/ag_045_3.webp): фотография, предоставленная пользователем 28.11.2026; автор и лицензия отдельно не указаны; преобразована в WebP для Armenia Guide
-- **Сагмосаванк**, [ag_050_1.webp](https://commons.wikimedia.org/wiki/File:Saghmosavank_Monastery_Complex_01.jpg): Մարի Ավետիսյան, CC BY-SA 4.0. Исходное изображение уменьшено и перекодировано в WebP.
-- **Сагмосаванк**, [ag_050_2.webp](https://commons.wikimedia.org/wiki/File:Interior_of_Saghmosavank_Monastery_-_Kasagh_Gorge_-_Near_Yerevan_-_Armenia_%2818991423935%29.jpg): Adam Jones from Kelowna, BC, Canada, CC BY-SA 2.0. Исходное изображение уменьшено и перекодировано в WebP.
+- **Монастырь Сагмосаванк и ущелье Касах**, [ag_050_1.webp](https://commons.wikimedia.org/wiki/File:Saghmosavank_Monastery_Complex_01.jpg): Մարի Ավետիսյան, CC BY-SA 4.0. Исходное изображение уменьшено и перекодировано в WebP.
+- **Монастырь Сагмосаванк и ущелье Касах**, [ag_050_2.webp](https://commons.wikimedia.org/wiki/File:Interior_of_Saghmosavank_Monastery_-_Kasagh_Gorge_-_Near_Yerevan_-_Armenia_%2818991423935%29.jpg): Adam Jones from Kelowna, BC, Canada, CC BY-SA 2.0. Исходное изображение уменьшено и перекодировано в WebP.
 - **Ангельский каньон**, [ag_043_1.webp](https://commons.wikimedia.org/wiki/File:Angels%27_canyon%2C_Dashtakhar.jpg): Գարվիք, CC BY-SA 4.0. Исходное изображение уменьшено и перекодировано в WebP.
 - **Ангельский каньон**, [ag_043_3.webp](https://commons.wikimedia.org/wiki/File:Canyon_of_Angels_in_Dashtakar.jpg): Wowan1978, CC BY-SA 4.0. Исходное изображение уменьшено и перекодировано в WebP.
 - **Водохранилище Азат**, [ag_107_1.webp](https://commons.wikimedia.org/wiki/File:Azat_Lake_and_Azat_Gorge%2C_Armenia.jpg): mk4oto https://www.instagram.com/mk4oto/, CC BY-SA 4.0. Исходное изображение уменьшено и перекодировано в WebP.
