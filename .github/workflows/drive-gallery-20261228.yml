@@ -48,10 +48,19 @@ jobs:
            const files=list.flatMap(p=>p.photos);
            assert.equal(list.length,72);
            assert.equal(files.length,221);
+           const pendingInitial=[["ag_095_3.webp","c6a46e9d290355f8aad1fd75f14fa1be560e0a0f"],["ag_070_1.webp","fac0741863a204306f52fbfda2415b94adb530fb"],["ag_070_2.webp","fa4e3be0f4756b5d82d48f6a98849ac3876229d9"],["ag_070_3.webp","0fa6f150ebe37f6f96b7f6d2edb77cc3a28e994e"],["ag_074_1.webp","765a09038ec492141055f023ea70c1df3d725ed8"],["ag_074_2.webp","a429b47785d5d7323461334657c8050c9ec9da84"],["ag_074_3.webp","c9c9afab60f9bd2a74fec1ba8ba31023d9ba663f"],["ag_077_1.webp","aab3972da03135a6b9ff33416e483df56e692141"],["ag_077_2.webp","3f711300cbb96f16b9098511e774c89b71d22a66"],["ag_077_3.webp","914453bf5044a676e61c3166b38f78d6fc9ede4f"],["ag_079_1.webp","a26686ed2e0415f9c56894095c820ff142c74252"],["ag_079_2.webp","57f5325b0e83a8262161426adf4b83d0f8865357"],["ag_079_3.webp","646ea14602bfb0e1a284336bf8e138f2587dbf2e"],["ag_080_1.webp","cfa2fd5415259be0b1caab37f68592cb49933231"],["ag_080_2.webp","eca68cbea45897285cc6c8bd1e52616997ccc6bd"],["ag_080_3.webp","b4cdb4cb1b9facc95a47be387b3f4600e2678c80"],["ag_100_1.webp","b3c43415f510d0998e18ac73e4339300cbf086de"],["ag_100_2.webp","251646712931db2af81e0a4704b50d6e666e86c8"],["ag_100_3.webp","93c2f71d10e676620885adf6106ba8d15b2ae203"],["ag_078_1.webp","3a58c7bfacae33e877606809f89af979de92127d"],["ag_078_2.webp","72333571500eb2d3c8fdba2ac0b2cd37b4622dda"],["ag_078_3.webp","f0d084283579c3c58b467bdc2f1a426e3bd2687a"],["ag_102_1.webp","3e5220d842adfd5146e20e68adb42bd2972b7835"],["ag_102_2.webp","68d987bda86f075429db17ee1e461ac7f78fc030"],["ag_102_3.webp","d59524efce57d6f04fea834023bda3e8025982fd"]];
+           const pending=[];
+           for(const [name,sha] of pendingInitial){
+            const b=await fs.readFile('images/places/'+name);
+            const deployed=crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
+            if(sha!==deployed) pending.push(name);
+           }
+           console.log('Photos still using previous versions:',pending.length,pending.join(', '));
            console.log('Live site, catalog and gallery review match the production commit.');
            let next=0,bytes=0,valid=0;
            const visit=async()=>{while(next<files.length){const file=files[next++];bytes+=await verify(file);valid++}};
            await Promise.all(Array.from({length:4},visit));
+           assert.equal(bytes,127935062);
            console.log('All',valid,'WebP downloads match the tested files across',list.length,'cards, including all of Kasakh and Angels Canyon.',bytes,'bytes.');
           })().catch(err=>{console.error(err);process.exitCode=1;});
           
