@@ -58,7 +58,7 @@ jobs:
            console.log('Photos still using previous versions:',pending.length,pending.join(', '));
            console.log('Live site, catalog and gallery review match the production commit.');
            let next=0,bytes=0,valid=0;
-           const visit=async()=>{while(next<files.length){const file=files[next++];bytes+=await verify(file);valid++}};
+           const visit=async()=>{while(next<files.length){const file=files[next++];const amount=await verify(file);bytes+=amount;valid++}};
            await Promise.all(Array.from({length:4},visit));
            assert.equal(bytes,127935062);
            console.log('All',valid,'WebP downloads match the tested files across',list.length,'cards, including all of Kasakh and Angels Canyon.',bytes,'bytes.');
