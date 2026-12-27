@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-12-28",
   "label": "ИИ-визуализация — не документальное фото",
-  "notice": "Изображения, созданные ИИ, не являются документальными фотографиями. Третий кадр Звартноца заменён на фотографию, предоставленную пользователем 28.11.2026. Все три изображения Святой Рипсиме (ag_046) — сгенерированные ИИ-иллюстрации.",
+  "notice": "Подтверждённые ИИ-иллюстрации отмечены в галереях. В других подборках есть кадры с обработкой и визуализации. Сведения о происхождении части файлов неполны.",
   "generated_images": [
     {
       "place": "Каскад",
@@ -126,22 +126,6 @@
     {
       "place": "Цицернакаберд",
       "id": "ag_039",
-      "slot": 1,
-      "path": "images/places/ag_039_1.webp",
-      "kind": "AI-generated",
-      "verified_as_actual_photo": false
-    },
-    {
-      "place": "Цицернакаберд",
-      "id": "ag_039",
-      "slot": 2,
-      "path": "images/places/ag_039_2.webp",
-      "kind": "AI-generated",
-      "verified_as_actual_photo": false
-    },
-    {
-      "place": "Цицернакаберд",
-      "id": "ag_039",
       "slot": 3,
       "path": "images/places/ag_039_3.webp",
       "kind": "AI-generated",
@@ -182,19 +166,11 @@
     {
       "place": "Церковь Святой Рипсиме",
       "id": "ag_046",
-      "slot": 2,
-      "path": "images/places/ag_046_2.webp",
-      "kind": "AI-generated",
-      "verified_as_actual_photo": false
-    },
-    {
-      "place": "Церковь Святой Рипсиме",
-      "id": "ag_046",
       "slot": 3,
       "path": "images/places/ag_046_3.webp",
       "kind": "AI-generated",
       "verified_as_actual_photo": false
     }
   ],
-  "remaining_photos": "Existing Wikimedia Commons photographs; see PHOTO_SOURCES.md."
+  "remaining_photos": "Подборка Armenia Guide от 28 декабря 2026 года. См. PHOTO_SOURCES.md."
 }
