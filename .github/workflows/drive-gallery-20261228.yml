@@ -1,27 +1,58 @@
-name: Check and prepare Drive gallery
+name: Check published Armenia Guide galleries
 on:
   push:
     branches: ['sync/drive-gallery-20261228']
     paths:
       - .github/workflows/drive-gallery-20261228.yml
-      - scripts/drive-gallery.cjs
-      - gallery-input/manifest.json
-      - gallery-input/check.cjs
 permissions:
-  contents: write
+  contents: read
 jobs:
-  prepare:
+  verify-pages:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - name: Install image decoder and mobile browser test tools
-        run: npm install --prefix "$RUNNER_TEMP/guide" --no-audit --no-fund --no-save sharp@0.33.5 playwright-core@1.55.0
-      - name: Validate source checksums and prepare mobile images
-        run: NODE_PATH="$RUNNER_TEMP/guide/node_modules" node scripts/drive-gallery.cjs
-      - name: Save prepared photos to this staging branch
+        with:
+          ref: 43c46b92785847688082e7afbb77f7479f30ce5a
+          persist-credentials: false
+      - name: Compare live HTML, catalog and all WebP files with the release
+        shell: bash
         run: |
-          git add -- images/places/ gallery-input/results.json
-          if git diff --cached --quiet; then exit 0; fi
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Verify Drive inputs and prepare WebP files for the guide"
-          git push origin HEAD:refs/heads/sync/drive-gallery-20261228
+          node <<'CHECK'
+          const assert=require("node:assert/strict");
+          const crypto=require("node:crypto");
+          const fs=require("node:fs/promises");
+          const wait=ms=>new Promise(r=>setTimeout(r,ms));
+          const base="https://vartazaryankaren14.github.io/Armenia-guide/";
+          async function verify(file,rounds=4){
+           const name=file.split('?')[0]||'index.html';
+           const expected=await fs.readFile(name);
+           const url=new URL(file,base);
+           for(let i=0;i<rounds;i++){
+             try {
+              if(!file.includes('?')||i>0)url.searchParams.set('vcheck',process.env.GITHUB_SHA.slice(0,12)+'-'+i);
+              const response=await fetch(url,{headers:{'User-Agent':'ArmeniaGuideGalleryCheck/1.0'},signal:AbortSignal.timeout(30000)});
+              assert(response.ok,name+' HTTP '+response.status);
+              const b=Buffer.from(await response.arrayBuffer());
+              if(!expected.equals(b))throw Error(name+' does not match the deployed commit ('+b.length+' compared to '+expected.length+' bytes)');
+              if(name.endsWith('.webp'))assert(response.headers.get('content-type').includes('image/webp'));
+              return b.length;
+             }catch(e){if(i+1===rounds)throw e;console.log('Retry',name,e.message);await wait((i+1)*3000)}
+           }
+          }
+          (async()=>{
+           await verify('',6);
+           await verify('catalog.json',5);
+           await verify('photo-review.html',5);
+           const list=JSON.parse(await fs.readFile('catalog.json','utf8'));
+           const files=list.flatMap(p=>p.photos);
+           assert.equal(list.length,72);
+           assert.equal(files.length,221);
+           console.log('Live site, catalog and gallery review match the production commit.');
+           let next=0,bytes=0,valid=0;
+           const visit=async()=>{while(next<files.length){const file=files[next++];bytes+=await verify(file);valid++}};
+           await Promise.all(Array.from({length:4},visit));
+           console.log('All',valid,'WebP downloads match the tested files across',list.length,'cards, including all of Kasakh and Angels Canyon.',bytes,'bytes.');
+          })().catch(err=>{console.error(err);process.exitCode=1;});
+          
+          CHECK
