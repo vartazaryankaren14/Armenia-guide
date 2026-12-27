@@ -1,0 +1,27 @@
+name: Check and prepare Drive gallery
+on:
+  push:
+    branches: ['sync/drive-gallery-20261228']
+    paths:
+      - .github/workflows/drive-gallery-20261228.yml
+      - scripts/drive-gallery.cjs
+      - gallery-input/manifest.json
+      - gallery-input/check.cjs
+permissions:
+  contents: write
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install image decoder and mobile browser test tools
+        run: npm install --prefix "$RUNNER_TEMP/guide" --no-audit --no-fund --no-save sharp@0.33.5 playwright-core@1.55.0
+      - name: Validate source checksums and prepare mobile images
+        run: NODE_PATH="$RUNNER_TEMP/guide/node_modules" node scripts/drive-gallery.cjs
+      - name: Save prepared photos to this staging branch
+        run: |
+          git add -- images/places/ gallery-input/results.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Verify Drive inputs and prepare WebP files for the guide"
+          git push origin HEAD:refs/heads/sync/drive-gallery-20261228
