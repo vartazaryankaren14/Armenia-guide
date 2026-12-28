@@ -1,0 +1,16 @@
+name: Armenia Guide destination checks
+on:
+  push:
+    branches: ['sync/drive-gallery-20261228']
+    paths: ['.github/workflows/guide-check.yml', 'scripts/check-guide-links.mjs']
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node scripts/check-guide-links.mjs
