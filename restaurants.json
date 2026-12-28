@@ -1,0 +1,314 @@
+[
+  {
+    "id": "food_lavash",
+    "name": "Lavash Restaurant",
+    "category": "Где поесть",
+    "region": "Ереван",
+    "cuisines": [
+      "Армянская"
+    ],
+    "keywords": "Лаваш ресторан лаваш завтрак",
+    "short": "Армянский завтрак и горячий лаваш",
+    "description": "На первом этаже пекут лаваш в тонире. К завтраку подают бртуч — свёрток из лаваша с начинкой, а к чаю можно взять халву, варенье и сухофрукты.",
+    "tip": "Если хотите увидеть, как пекут хлеб, уточните время следующей выпечки и попросите столик рядом с тониром.",
+    "address": "ул. Туманяна, 21",
+    "phone": "+374 10 60 88 00",
+    "site": "https://www.yeremyanprojects.com/en/restaurants/lavash",
+    "siteLabel": "Сайт ресторана",
+    "menu": "https://lavash.yeremyan.am/us/groups",
+    "menuLabel": "Меню",
+    "yandex": "https://yandex.ru/maps/org/lavash_restaurant/17799453789/",
+    "photos": [
+      "images/food/yrv_01.jpg?v=5ee9775eee7b",
+      "images/food/yrv_02.jpg?v=cc79a1926a53",
+      "images/food/yrv_03.jpg?v=2c3e809a0f2c"
+    ],
+    "photoCredits": [
+      {
+        "caption": "Завтрак",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g293932-d12321316-Reviews-Lavash_Restaurant-Yerevan.html"
+      },
+      {
+        "caption": "Зал",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g293932-d12321316-Reviews-Lavash_Restaurant-Yerevan.html"
+      },
+      {
+        "caption": "Вход",
+        "url": "https://armeniadiscovery.com/en/articles/best-restaurants-in-yerevan"
+      }
+    ]
+  },
+  {
+    "id": "food_sherep",
+    "name": "Sherep",
+    "category": "Где поесть",
+    "region": "Ереван",
+    "cuisines": [
+      "Международная"
+    ],
+    "keywords": "Шереп шерэп шэрэп шэреп",
+    "short": "За ужином у открытой кухни",
+    "description": "Рядом с площадью Республики можно наблюдать за работой поваров. У ресторана есть традиция — приглашённые шефы обмениваются с местным шефом половниками с автографами.",
+    "tip": "При бронировании попросите место с видом на кухню. Так можно проследить, как собирают и подают заказанное блюдо.",
+    "address": "ул. Царя Папа, 1",
+    "phone": "+374 10 60 08 80",
+    "site": "https://www.yeremyanprojects.com/en/restaurants/sherep",
+    "siteLabel": "Сайт ресторана",
+    "menu": "https://sherep.yeremyan.am/us/groups",
+    "menuLabel": "Меню",
+    "yandex": "https://yandex.ru/maps/org/sherep/160123111533/",
+    "photos": [
+      "images/food/yrv_04.jpg?v=77f245003c0b",
+      "images/food/yrv_05.jpg?v=e81f28e980e3",
+      "images/food/yrv_06.jpg?v=451efe1ed2f1"
+    ],
+    "photoCredits": [
+      {
+        "caption": "Зал",
+        "url": "https://prime.travel/restaurants/sherep-restaurant"
+      },
+      {
+        "caption": "Повара",
+        "url": "https://www.yeremyanprojects.com/en/restaurants/sherep"
+      },
+      {
+        "caption": "Подача",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g293932-d13157535-Reviews-Sherep_Restaurant-Yerevan.html"
+      }
+    ]
+  },
+  {
+    "id": "food_tavern_kingpap",
+    "name": "Tavern Yerevan",
+    "category": "Где поесть",
+    "region": "Ереван",
+    "cuisines": [
+      "Армянская"
+    ],
+    "keywords": "Таверна Ереван пандок ереван амиряна",
+    "short": "Армянский обед на компанию",
+    "description": "В этом филиале есть зал с каменными стенами и отдельная обеденная зона с длинным столом. Здесь удобно устроить обед на несколько человек и поделить блюда на всех.",
+    "tip": "При заказе назовите адрес филиала. Если собираетесь большой компанией, покажите администратору фото 09 и уточните, свободен ли этот стол.",
+    "address": "ул. Царя Папа, 5",
+    "phone": "+374 10 54 55 45",
+    "site": "https://www.yeremyanprojects.com/en/restaurants/tavern-yerevan",
+    "siteLabel": "Сайт ресторана",
+    "menu": "https://kingpap.yeremyan.am/us/groups",
+    "menuLabel": "Меню",
+    "yandex": "https://yandex.ru/maps/org/tavern_yerevan/75548457726/",
+    "mapNote": "В Яндекс Картах этот ресторан отмечен по адресу ул. Царя Папа, 5А.",
+    "photos": [
+      "images/food/yrv_07.jpg?v=6d321104b1c2",
+      "images/food/yrv_08.jpg?v=f347a431f25b",
+      "images/food/yrv_09.jpg?v=943c9fe39491"
+    ],
+    "photoCredits": [
+      {
+        "caption": "Общий стол",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g293932-d3492114-Reviews-Tavern_Yerevan-Yerevan.html"
+      },
+      {
+        "caption": "Зал",
+        "url": "https://bestofarmenia.com/en/food-and-feast/restaurants/armenian/tavern-pandok-yerevan/tavern-pandok-yerevan-amiryan-branch"
+      },
+      {
+        "caption": "Отдельный стол",
+        "url": "https://bestofarmenia.com/en/food-and-feast/restaurants/armenian/tavern-pandok-yerevan/tavern-pandok-yerevan-amiryan-branch"
+      }
+    ]
+  },
+  {
+    "id": "food_dolmama",
+    "name": "Dolmama",
+    "category": "Где поесть",
+    "region": "Ереван",
+    "cuisines": [
+      "Армянская"
+    ],
+    "keywords": "Долмама толма долма",
+    "short": "Долма в виноградном дворе",
+    "description": "В этом доме с 1998 года готовят армянские блюда по-своему. В фирменной долме в виноградный лист заворачивают кусочек вырезки с розмарином и перцем чили.",
+    "tip": "В тёплую погоду попросите столик во дворе под лозой. Если любите блюда помягче, спросите про остроту долмы до заказа.",
+    "address": "ул. Пушкина, 10",
+    "phone": "+374 33 56 13 54",
+    "site": "https://dolmama.am/",
+    "siteLabel": "Сайт и меню",
+    "yandex": "https://yandex.ru/maps/org/dolmama/122012101675/",
+    "photos": [
+      "images/food/yrv_10.jpg?v=976441d4d5b1",
+      "images/food/yrv_11.jpg?v=3b3fbfc3e505",
+      "images/food/yrv_12.jpg?v=2ddbcb1354c9"
+    ],
+    "photoCredits": [
+      {
+        "caption": "Двор",
+        "url": "https://dolmama.am/"
+      },
+      {
+        "caption": "Фирменная долма",
+        "url": "https://dolmama.am/"
+      },
+      {
+        "caption": "Интерьер",
+        "url": "https://dolmama.am/"
+      }
+    ]
+  },
+  {
+    "id": "food_gata",
+    "name": "Gata Tavern",
+    "category": "Где поесть",
+    "region": "Ереван",
+    "cuisines": [
+      "Армянская"
+    ],
+    "keywords": "Таверна Гата гата таверн гата пандок",
+    "short": "Гата к чаю на улице Туманяна",
+    "description": "Таверна с кирпичными арками названа в честь армянской выпечки. В классической гате начинка из муки, масла и сахара называется хориз. Здесь есть и варианты с орехами или халвой.",
+    "tip": "Спросите, какую гату сегодня пекли. Если вы вдвоём, возьмите на пробу два разных кусочка и поделите их пополам.",
+    "address": "ул. Туманяна, 22",
+    "phone": "+374 10 51 99 09",
+    "site": "https://gatapandok.am/en/contacts/",
+    "siteLabel": "Сайт ресторана",
+    "menu": "https://gatapandok.am/ru/glavnoe-menju/",
+    "menuLabel": "Меню",
+    "yandex": "https://yandex.ru/maps/org/taverna_gata/204989500909/",
+    "photos": [
+      "images/food/yrv_13.jpg?v=bba8012e12af",
+      "images/food/yrv_14.jpg?v=b292608b409d",
+      "images/food/yrv_15.jpg?v=262bf776ebb3"
+    ],
+    "photoCredits": [
+      {
+        "caption": "Вход",
+        "url": "https://visityerevan.am/restaurants/details/62/en/"
+      },
+      {
+        "caption": "Зал",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g293932-d4590368-Reviews-Gata_Tavern-Yerevan.html"
+      },
+      {
+        "caption": "Гата",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g293932-d4590368-Reviews-Gata_Tavern-Yerevan.html"
+      }
+    ]
+  },
+  {
+    "id": "food_tun_lahmajo",
+    "name": "Tun Lahmajo",
+    "category": "Где поесть",
+    "region": "Ереван",
+    "cuisines": [
+      "Армянская"
+    ],
+    "keywords": "Тун Ламаджо лахмаджо ламаджун",
+    "short": "Лепёшки во дворике",
+    "description": "За дверью на улице Теряна прячется дворик под виноградной лозой. Сюда заходят за ламаджо — тонкой лепёшкой с пряным мясным фаршем и хрустящими краями.",
+    "tip": "Пока лепёшка горячая, сбрызните её лимоном и сверните в трубочку. К пряной начинке возьмите прохладный тан.",
+    "address": "ул. Теряна, 23",
+    "phone": "+374 10 53 87 17",
+    "site": "https://www.visityerevan.am/restaurants/details/259/ru/",
+    "siteLabel": "Visit Yerevan",
+    "menu": "https://www.dish.am/venue/tun-lahmajo-yerevan/",
+    "menuLabel": "Блюда на Dish.am",
+    "yandex": "https://yandex.ru/maps/org/tun_lagmadzho_taverna/4697390764/",
+    "mapNote": "В Яндекс Картах этот ресторан отмечен по адресу ул. Теряна, 25.",
+    "photos": [
+      "images/food/yrv_16.jpg?v=442c3f59917e",
+      "images/food/yrv_17.jpg?v=20977cf8df6a",
+      "images/food/yrv_18.jpg?v=8a533a9bdcd1"
+    ],
+    "photoCredits": [
+      {
+        "caption": "Дворик",
+        "url": "https://mindtrip.ai/restaurant/yerevan-armenia/tun-lahmajo/re-7hk6WJZg"
+      },
+      {
+        "caption": "Ламаджо",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g293932-d10388658-Reviews-Tun_Lahmajo-Yerevan.html"
+      },
+      {
+        "caption": "Зал",
+        "url": "https://armeniaguide.me/restaurants/tun-lahmajo"
+      }
+    ]
+  },
+  {
+    "id": "food_kamancha",
+    "name": "Kamancha",
+    "category": "Где поесть",
+    "region": "Ереван",
+    "cuisines": [
+      "Армянская"
+    ],
+    "keywords": "Каманча каманчэ",
+    "short": "Ужин с живой музыкой",
+    "description": "В зале с яркими коврами звучит живая армянская музыка. Для первого знакомства с кухней попробуйте ассорти из трёх видов долмы — в виноградных листьях, в капусте и летнюю с овощами.",
+    "tip": "При бронировании уточните время выступления. Если хотите спокойно поговорить за ужином, попросите столик подальше от музыкантов.",
+    "address": "ул. Туманяна, 23",
+    "phone": "+374 95 71 17 00",
+    "site": "https://kamancha.am/ru",
+    "siteLabel": "Сайт ресторана",
+    "menu": "https://kamancha.am/ru/products",
+    "menuLabel": "Меню доставки",
+    "yandex": "https://yandex.ru/maps/org/kamancha/127227352592/",
+    "photos": [
+      "images/food/yrv_19.jpg?v=1b007f855894",
+      "images/food/yrv_20.jpg?v=e80c3c883fdb",
+      "images/food/yrv_21.jpg?v=c1241b966d3e"
+    ],
+    "photoCredits": [
+      {
+        "caption": "Зал",
+        "url": "https://ayrarattour.com/englisharmenia/restaurants_of_armenia/418-kamanch.html"
+      },
+      {
+        "caption": "Блюда на гриле",
+        "url": "https://www.spottedbylocals.com/yerevan/kamancha-restaurant/"
+      },
+      {
+        "caption": "Вход",
+        "url": "https://ayrarattour.com/englisharmenia/restaurants_of_armenia/418-kamanch.html"
+      }
+    ]
+  },
+  {
+    "id": "food_tumanyan_khinkali",
+    "name": "Tumanyan Khinkali",
+    "category": "Где поесть",
+    "region": "Ереван",
+    "cuisines": [
+      "Армянская",
+      "Грузинская"
+    ],
+    "keywords": "Туманян Хинкали Туманяни хинкальная",
+    "short": "Два способа подачи",
+    "description": "В хинкальной на Туманяна можно сравнить варёные и жареные хинкали с одной начинкой. В меню есть мясо, сыр, курица и грибы. А для жареных хинкали есть ещё одна начинка — яйцо с тархуном.",
+    "tip": "Начните с варёных хинкали с мясом. Откусите сбоку маленький кусочек и выпейте бульон. Жареные с тархуном попробуйте следом, пока корочка хрустит.",
+    "address": "ул. Туманяна, 21/1",
+    "phone": "+374 15 55 57 77",
+    "site": "https://xinkali.am/en/menu/",
+    "siteLabel": "Меню ресторана",
+    "yandex": "https://yandex.ru/maps/org/tumanyani_khinkali/198507173358/",
+    "mapNote": "В Яндекс Картах этот ресторан отмечен по адресу ул. Туманяна, 21.",
+    "photos": [
+      "images/food/yrv_22.jpg?v=322a5d3d156e",
+      "images/food/yrv_23.jpg?v=cddb68ee03a0",
+      "images/food/yrv_24.jpg?v=b2d58336459f"
+    ],
+    "photoCredits": [
+      {
+        "caption": "Хинкали",
+        "url": "https://www.tripadvisor.de/Restaurant_Review-g293932-d3532914-Reviews-Tumanyan_Khinkali-Yerevan.html"
+      },
+      {
+        "caption": "Зал",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g293932-d3532914-Reviews-Tumanyan_Khinkali-Yerevan.html"
+      },
+      {
+        "caption": "Вход",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g293932-d3532914-Reviews-Tumanyan_Khinkali-Yerevan.html"
+      }
+    ]
+  }
+]
