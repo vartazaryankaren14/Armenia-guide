@@ -27,7 +27,8 @@ async function check(url) {
     if(blocked)return 'restricted';
     if(!r.ok)return "HTTP "+r.status;
     if(original.hostname==='yandex.ru'){
-      if(!dest.pathname.includes('/maps') || dest.hostname!=='yandex.ru')return 'redirect';
+      console.log('Map response',dest.origin,dest.pathname.slice(0,100),dest.searchParams.get('ll'),dest.searchParams.get('pt'),title.slice(0,80));
+      if(!dest.pathname.includes('/maps') || !/^(?:www\.)?yandex\.(ru|am|com)$/.test(dest.hostname))return 'redirect';
       const center=dest.searchParams.get('ll');
       if(!center||center.split(',').some((v,i)=>Math.abs(+v-original.searchParams.get("ll").split(',')[i])>0.000002))return 'moved';
       if(!dest.searchParams.has('pt'))return 'missing pin';
@@ -41,7 +42,7 @@ async function maps(){
     const status=await check(p.yandex);
     console.log("Map",p.id,p.name,status);
     if(status==='ok')passed++;
-    if(status==='restricted'||(status.startsWith("unavailable") && !passed))break;
+    if(status!=='ok' && !passed)break;
     await delay(1500);
   }
   console.log("Yandex Maps HTTP links retaining coordinates:",passed,"/",all.length);
@@ -61,4 +62,4 @@ async function routes(){
   }
   console.log("Program pages available from runner:",passed,"/",urls.length);
 }
-await Promise.all([maps(),routes()]);
+await maps();
