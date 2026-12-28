@@ -105,6 +105,24 @@ async function run(){
   await page.locator('#detailSave').click();await page.locator('#closeDetail').click();
   await page.locator('#homeNav').click();
   strict.equal(await page.locator('#listings [data-open]').count(),72);
+  if(live){
+   const checked=await page.evaluate(async images=>{
+    let passed=0;
+    for(let i=0;i<images.length;i+=5){
+     await Promise.all(images.slice(i,i+5).map(async src=>{
+      let el=new Image();el.src=src;
+      await el.decode();
+      if(el.naturalWidth===0||el.naturalHeight===0)throw Error('Image did not load '+src);
+      passed++;
+     }));
+    }
+    return passed;
+   },catalog.flatMap(p=>p.photos));
+   strict.equal(checked,221);
+   console.log('Photos decoded in live mobile browser:',checked);
+   const defaultPage=await fetch(url);
+   console.log('Default URL version', (await defaultPage.text()).match(/armenia-guide-version" content="([^"]+)/)?.[1]);
+  }
   strict.deepEqual(errors,[]);
   console.log('Search, Kecharis map, gallery, favorites and back navigation OK');
  } finally{await browser.close()}
