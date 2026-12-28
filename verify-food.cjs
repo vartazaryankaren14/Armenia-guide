@@ -121,6 +121,8 @@ async function test(){
    await new Promise(f=>setTimeout(f,900))
   }
  }else{
+  const previousURL=await (await fetch(url+'?v=guide-20261228-v17')).text()
+  console.log('Previously shared URL version',previousURL.match(/armenia-guide-version" content="([^"]+)/)?.[1])
   console.log('Default release version',(await (await fetch(url)).text()).match(/armenia-guide-version" content="([^"]+)/)?.[1])
  }
 }

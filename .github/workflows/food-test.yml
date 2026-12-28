@@ -14,7 +14,7 @@ jobs:
           persist-credentials: false
       - name: Test the guide in mobile Chrome
         env:
-          LIVE: "false"
+          LIVE: "true"
         run: |
           npm install --prefix "$RUNNER_TEMP/guide" --no-audit --no-fund --no-save --ignore-scripts playwright-core@1.55.0
           NODE_PATH="$RUNNER_TEMP/guide/node_modules" node verify-food.cjs
